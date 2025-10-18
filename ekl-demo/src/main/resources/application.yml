@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: ekl-demo
+
+logging:
+  file:
+    name: logs/spring-elk.log
+  level:
+    root: INFO
+    com.tu.paquete: DEBUG
